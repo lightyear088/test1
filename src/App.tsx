@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
 import { Counter } from './components/Counter'
 
@@ -14,14 +13,16 @@ function App() {
     console.log(count % 2 == 1)
     setIsVisible(count % 2 == 1)
   }
+  const fun1 = () => {
+    setCount((count) => count + 1)
+    console.log(count % 2 == 1)
+    setIsVisible(count % 2 == 1)
+  }
 
 
   return (
     <>
       <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
         <a href="https://react.dev" target="_blank">
           <img src={reactLogo} className="logo react" alt="React logo" />
         </a>
@@ -29,6 +30,7 @@ function App() {
       <h1>Vite + React</h1>
       <div className="card">
         <button onClick={fun}>
+          <button onClick={fun1}>тык</button>
           count is {count}
         </button>
         <p>
